@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/master.swiftdeps"
+  },
+  "/Users/saunguyen/code/Library/FileStorageKit/Sources/FileStorageKit/Extensions/String+Extensions.swift": {
+    "dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/String+Extensions.d",
+    "object": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/String+Extensions.swift.o",
+    "swiftmodule": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/String+Extensions~partial.swiftmodule",
+    "swift-dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/String+Extensions.swiftdeps",
+    "diagnostics": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/String+Extensions.dia"
+  },
+  "/Users/saunguyen/code/Library/FileStorageKit/Sources/FileStorageKit/Extensions/URL+Extensions.swift": {
+    "dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/URL+Extensions.d",
+    "object": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/URL+Extensions.swift.o",
+    "swiftmodule": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/URL+Extensions~partial.swiftmodule",
+    "swift-dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/URL+Extensions.swiftdeps",
+    "diagnostics": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/URL+Extensions.dia"
+  },
+  "/Users/saunguyen/code/Library/FileStorageKit/Sources/FileStorageKit/FileStorageManager.swift": {
+    "dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageManager.d",
+    "object": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageManager.swift.o",
+    "swiftmodule": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageManager.swiftdeps",
+    "diagnostics": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageManager.dia"
+  },
+  "/Users/saunguyen/code/Library/FileStorageKit/Sources/FileStorageKit/Models/FileError.swift": {
+    "dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileError.d",
+    "object": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileError.swift.o",
+    "swiftmodule": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileError~partial.swiftmodule",
+    "swift-dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileError.swiftdeps",
+    "diagnostics": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileError.dia"
+  },
+  "/Users/saunguyen/code/Library/FileStorageKit/Sources/FileStorageKit/Models/FileItem.swift": {
+    "dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileItem.d",
+    "object": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileItem.swift.o",
+    "swiftmodule": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileItem.swiftdeps",
+    "diagnostics": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileItem.dia"
+  },
+  "/Users/saunguyen/code/Library/FileStorageKit/Sources/FileStorageKit/Models/FileStorageConfiguration.swift": {
+    "dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageConfiguration.d",
+    "object": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageConfiguration.swift.o",
+    "swiftmodule": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageConfiguration.swiftdeps",
+    "diagnostics": "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/FileStorageConfiguration.dia"
+  }
+}

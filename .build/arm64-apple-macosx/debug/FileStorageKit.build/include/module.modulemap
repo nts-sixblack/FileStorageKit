@@ -1,0 +1,3 @@
+module FileStorageKit {
+    header "/Users/saunguyen/code/Library/FileStorageKit/.build/arm64-apple-macosx/debug/FileStorageKit.build/include/FileStorageKit-Swift.h"
+}
